@@ -1,0 +1,541 @@
+date,sku,units
+2025-07-01,EVAL-A Notebook Set,16
+2025-07-02,EVAL-A Notebook Set,14
+2025-07-03,EVAL-A Notebook Set,13
+2025-07-04,EVAL-A Notebook Set,19
+2025-07-05,EVAL-A Notebook Set,23
+2025-07-06,EVAL-A Notebook Set,27
+2025-07-07,EVAL-A Notebook Set,28
+2025-07-08,EVAL-A Notebook Set,18
+2025-07-09,EVAL-A Notebook Set,16
+2025-07-10,EVAL-A Notebook Set,15
+2025-07-11,EVAL-A Notebook Set,22
+2025-07-12,EVAL-A Notebook Set,27
+2025-07-13,EVAL-A Notebook Set,21
+2025-07-14,EVAL-A Notebook Set,27
+2025-07-15,EVAL-A Notebook Set,19
+2025-07-16,EVAL-A Notebook Set,14
+2025-07-17,EVAL-A Notebook Set,7
+2025-07-18,EVAL-A Notebook Set,13
+2025-07-19,EVAL-A Notebook Set,23
+2025-07-20,EVAL-A Notebook Set,26
+2025-07-21,EVAL-A Notebook Set,25
+2025-07-22,EVAL-A Notebook Set,17
+2025-07-23,EVAL-A Notebook Set,14
+2025-07-24,EVAL-A Notebook Set,11
+2025-07-25,EVAL-A Notebook Set,21
+2025-07-26,EVAL-A Notebook Set,28
+2025-07-27,EVAL-A Notebook Set,26
+2025-07-28,EVAL-A Notebook Set,31
+2025-07-29,EVAL-A Notebook Set,19
+2025-07-30,EVAL-A Notebook Set,17
+2025-07-31,EVAL-A Notebook Set,11
+2025-08-01,EVAL-A Notebook Set,17
+2025-08-02,EVAL-A Notebook Set,25
+2025-08-03,EVAL-A Notebook Set,28
+2025-08-04,EVAL-A Notebook Set,26
+2025-08-05,EVAL-A Notebook Set,18
+2025-08-06,EVAL-A Notebook Set,11
+2025-08-07,EVAL-A Notebook Set,10
+2025-08-08,EVAL-A Notebook Set,18
+2025-08-09,EVAL-A Notebook Set,32
+2025-08-10,EVAL-A Notebook Set,25
+2025-08-11,EVAL-A Notebook Set,25
+2025-08-12,EVAL-A Notebook Set,19
+2025-08-13,EVAL-A Notebook Set,7
+2025-08-14,EVAL-A Notebook Set,14
+2025-08-15,EVAL-A Notebook Set,26
+2025-08-16,EVAL-A Notebook Set,19
+2025-08-17,EVAL-A Notebook Set,27
+2025-08-18,EVAL-A Notebook Set,24
+2025-08-19,EVAL-A Notebook Set,14
+2025-08-20,EVAL-A Notebook Set,14
+2025-08-21,EVAL-A Notebook Set,14
+2025-08-22,EVAL-A Notebook Set,15
+2025-08-23,EVAL-A Notebook Set,30
+2025-08-24,EVAL-A Notebook Set,31
+2025-08-25,EVAL-A Notebook Set,28
+2025-08-26,EVAL-A Notebook Set,23
+2025-08-27,EVAL-A Notebook Set,14
+2025-08-28,EVAL-A Notebook Set,15
+2025-08-29,EVAL-A Notebook Set,15
+2025-08-30,EVAL-A Notebook Set,30
+2025-08-31,EVAL-A Notebook Set,26
+2025-09-01,EVAL-A Notebook Set,22
+2025-09-02,EVAL-A Notebook Set,12
+2025-09-03,EVAL-A Notebook Set,9
+2025-09-04,EVAL-A Notebook Set,12
+2025-09-05,EVAL-A Notebook Set,26
+2025-09-06,EVAL-A Notebook Set,19
+2025-09-07,EVAL-A Notebook Set,23
+2025-09-08,EVAL-A Notebook Set,25
+2025-09-09,EVAL-A Notebook Set,23
+2025-09-10,EVAL-A Notebook Set,15
+2025-09-11,EVAL-A Notebook Set,7
+2025-09-12,EVAL-A Notebook Set,11
+2025-09-13,EVAL-A Notebook Set,29
+2025-09-14,EVAL-A Notebook Set,26
+2025-09-15,EVAL-A Notebook Set,20
+2025-09-16,EVAL-A Notebook Set,21
+2025-09-17,EVAL-A Notebook Set,17
+2025-09-18,EVAL-A Notebook Set,15
+2025-09-19,EVAL-A Notebook Set,22
+2025-09-20,EVAL-A Notebook Set,29
+2025-09-21,EVAL-A Notebook Set,35
+2025-09-22,EVAL-A Notebook Set,27
+2025-09-23,EVAL-A Notebook Set,19
+2025-09-24,EVAL-A Notebook Set,15
+2025-09-25,EVAL-A Notebook Set,8
+2025-09-26,EVAL-A Notebook Set,26
+2025-09-27,EVAL-A Notebook Set,31
+2025-09-28,EVAL-A Notebook Set,31
+2025-09-29,EVAL-A Notebook Set,17
+2025-09-30,EVAL-A Notebook Set,15
+2025-10-01,EVAL-A Notebook Set,16
+2025-10-02,EVAL-A Notebook Set,7
+2025-10-03,EVAL-A Notebook Set,20
+2025-10-04,EVAL-A Notebook Set,32
+2025-10-05,EVAL-A Notebook Set,24
+2025-10-06,EVAL-A Notebook Set,31
+2025-10-07,EVAL-A Notebook Set,20
+2025-10-08,EVAL-A Notebook Set,12
+2025-10-09,EVAL-A Notebook Set,16
+2025-10-10,EVAL-A Notebook Set,24
+2025-10-11,EVAL-A Notebook Set,28
+2025-10-12,EVAL-A Notebook Set,34
+2025-10-13,EVAL-A Notebook Set,22
+2025-10-14,EVAL-A Notebook Set,16
+2025-10-15,EVAL-A Notebook Set,17
+2025-10-16,EVAL-A Notebook Set,15
+2025-10-17,EVAL-A Notebook Set,18
+2025-10-18,EVAL-A Notebook Set,31
+2025-10-19,EVAL-A Notebook Set,35
+2025-10-20,EVAL-A Notebook Set,23
+2025-10-21,EVAL-A Notebook Set,12
+2025-10-22,EVAL-A Notebook Set,12
+2025-10-23,EVAL-A Notebook Set,14
+2025-10-24,EVAL-A Notebook Set,20
+2025-10-25,EVAL-A Notebook Set,33
+2025-10-26,EVAL-A Notebook Set,25
+2025-10-27,EVAL-A Notebook Set,30
+2025-10-28,EVAL-A Notebook Set,12
+2025-10-29,EVAL-A Notebook Set,10
+2025-10-30,EVAL-A Notebook Set,17
+2025-10-31,EVAL-A Notebook Set,26
+2025-11-01,EVAL-A Notebook Set,31
+2025-11-02,EVAL-A Notebook Set,31
+2025-11-03,EVAL-A Notebook Set,26
+2025-11-04,EVAL-A Notebook Set,18
+2025-11-05,EVAL-A Notebook Set,15
+2025-11-06,EVAL-A Notebook Set,14
+2025-11-07,EVAL-A Notebook Set,22
+2025-11-08,EVAL-A Notebook Set,30
+2025-11-09,EVAL-A Notebook Set,30
+2025-11-10,EVAL-A Notebook Set,28
+2025-11-11,EVAL-A Notebook Set,20
+2025-11-12,EVAL-A Notebook Set,21
+2025-11-13,EVAL-A Notebook Set,16
+2025-11-14,EVAL-A Notebook Set,20
+2025-11-15,EVAL-A Notebook Set,27
+2025-11-16,EVAL-A Notebook Set,30
+2025-11-17,EVAL-A Notebook Set,29
+2025-11-18,EVAL-A Notebook Set,16
+2025-11-19,EVAL-A Notebook Set,15
+2025-11-20,EVAL-A Notebook Set,22
+2025-11-21,EVAL-A Notebook Set,11
+2025-11-22,EVAL-A Notebook Set,24
+2025-11-23,EVAL-A Notebook Set,31
+2025-11-24,EVAL-A Notebook Set,27
+2025-11-25,EVAL-A Notebook Set,19
+2025-11-26,EVAL-A Notebook Set,11
+2025-11-27,EVAL-A Notebook Set,17
+2025-11-28,EVAL-A Notebook Set,23
+2025-11-29,EVAL-A Notebook Set,26
+2025-11-30,EVAL-A Notebook Set,40
+2025-12-01,EVAL-A Notebook Set,27
+2025-12-02,EVAL-A Notebook Set,16
+2025-12-03,EVAL-A Notebook Set,13
+2025-12-04,EVAL-A Notebook Set,14
+2025-12-05,EVAL-A Notebook Set,21
+2025-12-06,EVAL-A Notebook Set,17
+2025-12-07,EVAL-A Notebook Set,28
+2025-12-08,EVAL-A Notebook Set,29
+2025-12-09,EVAL-A Notebook Set,13
+2025-12-10,EVAL-A Notebook Set,13
+2025-12-11,EVAL-A Notebook Set,19
+2025-12-12,EVAL-A Notebook Set,25
+2025-12-13,EVAL-A Notebook Set,34
+2025-12-14,EVAL-A Notebook Set,23
+2025-12-15,EVAL-A Notebook Set,24
+2025-12-16,EVAL-A Notebook Set,17
+2025-12-17,EVAL-A Notebook Set,16
+2025-12-18,EVAL-A Notebook Set,19
+2025-12-19,EVAL-A Notebook Set,11
+2025-12-20,EVAL-A Notebook Set,33
+2025-12-21,EVAL-A Notebook Set,24
+2025-12-22,EVAL-A Notebook Set,28
+2025-12-23,EVAL-A Notebook Set,12
+2025-12-24,EVAL-A Notebook Set,14
+2025-12-25,EVAL-A Notebook Set,20
+2025-12-26,EVAL-A Notebook Set,21
+2025-12-27,EVAL-A Notebook Set,29
+2025-07-01,EVAL-B Water Bottle,26
+2025-07-02,EVAL-B Water Bottle,18
+2025-07-03,EVAL-B Water Bottle,18
+2025-07-04,EVAL-B Water Bottle,34
+2025-07-05,EVAL-B Water Bottle,38
+2025-07-06,EVAL-B Water Bottle,33
+2025-07-07,EVAL-B Water Bottle,44
+2025-07-08,EVAL-B Water Bottle,16
+2025-07-09,EVAL-B Water Bottle,22
+2025-07-10,EVAL-B Water Bottle,17
+2025-07-11,EVAL-B Water Bottle,27
+2025-07-12,EVAL-B Water Bottle,36
+2025-07-13,EVAL-B Water Bottle,36
+2025-07-14,EVAL-B Water Bottle,33
+2025-07-15,EVAL-B Water Bottle,14
+2025-07-16,EVAL-B Water Bottle,9
+2025-07-17,EVAL-B Water Bottle,22
+2025-07-18,EVAL-B Water Bottle,21
+2025-07-19,EVAL-B Water Bottle,28
+2025-07-20,EVAL-B Water Bottle,27
+2025-07-21,EVAL-B Water Bottle,36
+2025-07-22,EVAL-B Water Bottle,26
+2025-07-23,EVAL-B Water Bottle,24
+2025-07-24,EVAL-B Water Bottle,14
+2025-07-25,EVAL-B Water Bottle,26
+2025-07-26,EVAL-B Water Bottle,27
+2025-07-27,EVAL-B Water Bottle,38
+2025-07-28,EVAL-B Water Bottle,38
+2025-07-29,EVAL-B Water Bottle,17
+2025-07-30,EVAL-B Water Bottle,25
+2025-07-31,EVAL-B Water Bottle,24
+2025-08-01,EVAL-B Water Bottle,25
+2025-08-02,EVAL-B Water Bottle,23
+2025-08-03,EVAL-B Water Bottle,41
+2025-08-04,EVAL-B Water Bottle,29
+2025-08-05,EVAL-B Water Bottle,19
+2025-08-06,EVAL-B Water Bottle,19
+2025-08-07,EVAL-B Water Bottle,21
+2025-08-08,EVAL-B Water Bottle,33
+2025-08-09,EVAL-B Water Bottle,27
+2025-08-10,EVAL-B Water Bottle,40
+2025-08-11,EVAL-B Water Bottle,37
+2025-08-12,EVAL-B Water Bottle,29
+2025-08-13,EVAL-B Water Bottle,16
+2025-08-14,EVAL-B Water Bottle,15
+2025-08-15,EVAL-B Water Bottle,31
+2025-08-16,EVAL-B Water Bottle,33
+2025-08-17,EVAL-B Water Bottle,35
+2025-08-18,EVAL-B Water Bottle,36
+2025-08-19,EVAL-B Water Bottle,20
+2025-08-20,EVAL-B Water Bottle,5
+2025-08-21,EVAL-B Water Bottle,17
+2025-08-22,EVAL-B Water Bottle,16
+2025-08-23,EVAL-B Water Bottle,37
+2025-08-24,EVAL-B Water Bottle,36
+2025-08-25,EVAL-B Water Bottle,26
+2025-08-26,EVAL-B Water Bottle,22
+2025-08-27,EVAL-B Water Bottle,21
+2025-08-28,EVAL-B Water Bottle,19
+2025-08-29,EVAL-B Water Bottle,32
+2025-08-30,EVAL-B Water Bottle,32
+2025-08-31,EVAL-B Water Bottle,39
+2025-09-01,EVAL-B Water Bottle,37
+2025-09-02,EVAL-B Water Bottle,30
+2025-09-03,EVAL-B Water Bottle,13
+2025-09-04,EVAL-B Water Bottle,23
+2025-09-05,EVAL-B Water Bottle,16
+2025-09-06,EVAL-B Water Bottle,27
+2025-09-07,EVAL-B Water Bottle,24
+2025-09-08,EVAL-B Water Bottle,34
+2025-09-09,EVAL-B Water Bottle,15
+2025-09-10,EVAL-B Water Bottle,17
+2025-09-11,EVAL-B Water Bottle,17
+2025-09-12,EVAL-B Water Bottle,25
+2025-09-13,EVAL-B Water Bottle,29
+2025-09-14,EVAL-B Water Bottle,35
+2025-09-15,EVAL-B Water Bottle,38
+2025-09-16,EVAL-B Water Bottle,22
+2025-09-17,EVAL-B Water Bottle,19
+2025-09-18,EVAL-B Water Bottle,23
+2025-09-19,EVAL-B Water Bottle,24
+2025-09-20,EVAL-B Water Bottle,26
+2025-09-21,EVAL-B Water Bottle,31
+2025-09-22,EVAL-B Water Bottle,34
+2025-09-23,EVAL-B Water Bottle,13
+2025-09-24,EVAL-B Water Bottle,14
+2025-09-25,EVAL-B Water Bottle,23
+2025-09-26,EVAL-B Water Bottle,29
+2025-09-27,EVAL-B Water Bottle,32
+2025-09-28,EVAL-B Water Bottle,38
+2025-09-29,EVAL-B Water Bottle,30
+2025-09-30,EVAL-B Water Bottle,15
+2025-10-01,EVAL-B Water Bottle,9
+2025-10-02,EVAL-B Water Bottle,15
+2025-10-03,EVAL-B Water Bottle,30
+2025-10-04,EVAL-B Water Bottle,29
+2025-10-05,EVAL-B Water Bottle,29
+2025-10-06,EVAL-B Water Bottle,25
+2025-10-07,EVAL-B Water Bottle,14
+2025-10-08,EVAL-B Water Bottle,16
+2025-10-09,EVAL-B Water Bottle,12
+2025-10-10,EVAL-B Water Bottle,27
+2025-10-11,EVAL-B Water Bottle,20
+2025-10-12,EVAL-B Water Bottle,35
+2025-10-13,EVAL-B Water Bottle,25
+2025-10-14,EVAL-B Water Bottle,11
+2025-10-15,EVAL-B Water Bottle,20
+2025-10-16,EVAL-B Water Bottle,17
+2025-10-17,EVAL-B Water Bottle,14
+2025-10-18,EVAL-B Water Bottle,27
+2025-10-19,EVAL-B Water Bottle,35
+2025-10-20,EVAL-B Water Bottle,26
+2025-10-21,EVAL-B Water Bottle,25
+2025-10-22,EVAL-B Water Bottle,20
+2025-10-23,EVAL-B Water Bottle,21
+2025-10-24,EVAL-B Water Bottle,26
+2025-10-25,EVAL-B Water Bottle,38
+2025-10-26,EVAL-B Water Bottle,37
+2025-10-27,EVAL-B Water Bottle,31
+2025-10-28,EVAL-B Water Bottle,11
+2025-10-29,EVAL-B Water Bottle,21
+2025-10-30,EVAL-B Water Bottle,25
+2025-10-31,EVAL-B Water Bottle,23
+2025-11-01,EVAL-B Water Bottle,29
+2025-11-02,EVAL-B Water Bottle,43
+2025-11-03,EVAL-B Water Bottle,20
+2025-11-04,EVAL-B Water Bottle,23
+2025-11-05,EVAL-B Water Bottle,28
+2025-11-06,EVAL-B Water Bottle,13
+2025-11-07,EVAL-B Water Bottle,28
+2025-11-08,EVAL-B Water Bottle,41
+2025-11-09,EVAL-B Water Bottle,32
+2025-11-10,EVAL-B Water Bottle,31
+2025-11-11,EVAL-B Water Bottle,25
+2025-11-12,EVAL-B Water Bottle,12
+2025-11-13,EVAL-B Water Bottle,17
+2025-11-14,EVAL-B Water Bottle,26
+2025-11-15,EVAL-B Water Bottle,35
+2025-11-16,EVAL-B Water Bottle,33
+2025-11-17,EVAL-B Water Bottle,27
+2025-11-18,EVAL-B Water Bottle,16
+2025-11-19,EVAL-B Water Bottle,14
+2025-11-20,EVAL-B Water Bottle,22
+2025-11-21,EVAL-B Water Bottle,25
+2025-11-22,EVAL-B Water Bottle,27
+2025-11-23,EVAL-B Water Bottle,29
+2025-11-24,EVAL-B Water Bottle,42
+2025-11-25,EVAL-B Water Bottle,26
+2025-11-26,EVAL-B Water Bottle,19
+2025-11-27,EVAL-B Water Bottle,5
+2025-11-28,EVAL-B Water Bottle,28
+2025-11-29,EVAL-B Water Bottle,34
+2025-11-30,EVAL-B Water Bottle,41
+2025-12-01,EVAL-B Water Bottle,30
+2025-12-02,EVAL-B Water Bottle,20
+2025-12-03,EVAL-B Water Bottle,19
+2025-12-04,EVAL-B Water Bottle,8
+2025-12-05,EVAL-B Water Bottle,30
+2025-12-06,EVAL-B Water Bottle,33
+2025-12-07,EVAL-B Water Bottle,29
+2025-12-08,EVAL-B Water Bottle,35
+2025-12-09,EVAL-B Water Bottle,30
+2025-12-10,EVAL-B Water Bottle,9
+2025-12-11,EVAL-B Water Bottle,14
+2025-12-12,EVAL-B Water Bottle,26
+2025-12-13,EVAL-B Water Bottle,32
+2025-12-14,EVAL-B Water Bottle,31
+2025-12-15,EVAL-B Water Bottle,23
+2025-12-16,EVAL-B Water Bottle,31
+2025-12-17,EVAL-B Water Bottle,21
+2025-12-18,EVAL-B Water Bottle,12
+2025-12-19,EVAL-B Water Bottle,17
+2025-12-20,EVAL-B Water Bottle,39
+2025-12-21,EVAL-B Water Bottle,37
+2025-12-22,EVAL-B Water Bottle,37
+2025-12-23,EVAL-B Water Bottle,25
+2025-12-24,EVAL-B Water Bottle,12
+2025-12-25,EVAL-B Water Bottle,19
+2025-12-26,EVAL-B Water Bottle,13
+2025-12-27,EVAL-B Water Bottle,27
+2025-07-01,EVAL-C Backpack,8
+2025-07-02,EVAL-C Backpack,7
+2025-07-03,EVAL-C Backpack,5
+2025-07-04,EVAL-C Backpack,11
+2025-07-05,EVAL-C Backpack,17
+2025-07-06,EVAL-C Backpack,18
+2025-07-07,EVAL-C Backpack,15
+2025-07-08,EVAL-C Backpack,9
+2025-07-09,EVAL-C Backpack,5
+2025-07-10,EVAL-C Backpack,9
+2025-07-11,EVAL-C Backpack,11
+2025-07-12,EVAL-C Backpack,13
+2025-07-13,EVAL-C Backpack,15
+2025-07-14,EVAL-C Backpack,14
+2025-07-15,EVAL-C Backpack,8
+2025-07-16,EVAL-C Backpack,6
+2025-07-17,EVAL-C Backpack,7
+2025-07-18,EVAL-C Backpack,12
+2025-07-19,EVAL-C Backpack,15
+2025-07-20,EVAL-C Backpack,13
+2025-07-21,EVAL-C Backpack,15
+2025-07-22,EVAL-C Backpack,12
+2025-07-23,EVAL-C Backpack,7
+2025-07-24,EVAL-C Backpack,6
+2025-07-25,EVAL-C Backpack,13
+2025-07-26,EVAL-C Backpack,13
+2025-07-27,EVAL-C Backpack,11
+2025-07-28,EVAL-C Backpack,14
+2025-07-29,EVAL-C Backpack,6
+2025-07-30,EVAL-C Backpack,8
+2025-07-31,EVAL-C Backpack,4
+2025-08-01,EVAL-C Backpack,3
+2025-08-02,EVAL-C Backpack,13
+2025-08-03,EVAL-C Backpack,22
+2025-08-04,EVAL-C Backpack,13
+2025-08-05,EVAL-C Backpack,5
+2025-08-06,EVAL-C Backpack,4
+2025-08-07,EVAL-C Backpack,9
+2025-08-08,EVAL-C Backpack,13
+2025-08-09,EVAL-C Backpack,16
+2025-08-10,EVAL-C Backpack,21
+2025-08-11,EVAL-C Backpack,16
+2025-08-12,EVAL-C Backpack,9
+2025-08-13,EVAL-C Backpack,8
+2025-08-14,EVAL-C Backpack,12
+2025-08-15,EVAL-C Backpack,14
+2025-08-16,EVAL-C Backpack,19
+2025-08-17,EVAL-C Backpack,14
+2025-08-18,EVAL-C Backpack,14
+2025-08-19,EVAL-C Backpack,11
+2025-08-20,EVAL-C Backpack,5
+2025-08-21,EVAL-C Backpack,10
+2025-08-22,EVAL-C Backpack,13
+2025-08-23,EVAL-C Backpack,19
+2025-08-24,EVAL-C Backpack,17
+2025-08-25,EVAL-C Backpack,22
+2025-08-26,EVAL-C Backpack,13
+2025-08-27,EVAL-C Backpack,5
+2025-08-28,EVAL-C Backpack,7
+2025-08-29,EVAL-C Backpack,19
+2025-08-30,EVAL-C Backpack,15
+2025-08-31,EVAL-C Backpack,20
+2025-09-01,EVAL-C Backpack,17
+2025-09-02,EVAL-C Backpack,9
+2025-09-03,EVAL-C Backpack,2
+2025-09-04,EVAL-C Backpack,8
+2025-09-05,EVAL-C Backpack,13
+2025-09-06,EVAL-C Backpack,20
+2025-09-07,EVAL-C Backpack,20
+2025-09-08,EVAL-C Backpack,14
+2025-09-09,EVAL-C Backpack,12
+2025-09-10,EVAL-C Backpack,8
+2025-09-11,EVAL-C Backpack,8
+2025-09-12,EVAL-C Backpack,12
+2025-09-13,EVAL-C Backpack,16
+2025-09-14,EVAL-C Backpack,20
+2025-09-15,EVAL-C Backpack,11
+2025-09-16,EVAL-C Backpack,7
+2025-09-17,EVAL-C Backpack,6
+2025-09-18,EVAL-C Backpack,3
+2025-09-19,EVAL-C Backpack,11
+2025-09-20,EVAL-C Backpack,11
+2025-09-21,EVAL-C Backpack,16
+2025-09-22,EVAL-C Backpack,16
+2025-09-23,EVAL-C Backpack,11
+2025-09-24,EVAL-C Backpack,6
+2025-09-25,EVAL-C Backpack,7
+2025-09-26,EVAL-C Backpack,8
+2025-09-27,EVAL-C Backpack,22
+2025-09-28,EVAL-C Backpack,19
+2025-09-29,EVAL-C Backpack,18
+2025-09-30,EVAL-C Backpack,7
+2025-10-01,EVAL-C Backpack,6
+2025-10-02,EVAL-C Backpack,2
+2025-10-03,EVAL-C Backpack,14
+2025-10-04,EVAL-C Backpack,20
+2025-10-05,EVAL-C Backpack,12
+2025-10-06,EVAL-C Backpack,15
+2025-10-07,EVAL-C Backpack,11
+2025-10-08,EVAL-C Backpack,1
+2025-10-09,EVAL-C Backpack,2
+2025-10-10,EVAL-C Backpack,9
+2025-10-11,EVAL-C Backpack,15
+2025-10-12,EVAL-C Backpack,14
+2025-10-13,EVAL-C Backpack,15
+2025-10-14,EVAL-C Backpack,10
+2025-10-15,EVAL-C Backpack,8
+2025-10-16,EVAL-C Backpack,10
+2025-10-17,EVAL-C Backpack,17
+2025-10-18,EVAL-C Backpack,20
+2025-10-19,EVAL-C Backpack,14
+2025-10-20,EVAL-C Backpack,13
+2025-10-21,EVAL-C Backpack,6
+2025-10-22,EVAL-C Backpack,3
+2025-10-23,EVAL-C Backpack,7
+2025-10-24,EVAL-C Backpack,12
+2025-10-25,EVAL-C Backpack,19
+2025-10-26,EVAL-C Backpack,14
+2025-10-27,EVAL-C Backpack,11
+2025-10-28,EVAL-C Backpack,10
+2025-10-29,EVAL-C Backpack,6
+2025-10-30,EVAL-C Backpack,7
+2025-10-31,EVAL-C Backpack,12
+2025-11-01,EVAL-C Backpack,15
+2025-11-02,EVAL-C Backpack,20
+2025-11-03,EVAL-C Backpack,16
+2025-11-04,EVAL-C Backpack,9
+2025-11-05,EVAL-C Backpack,4
+2025-11-06,EVAL-C Backpack,7
+2025-11-07,EVAL-C Backpack,4
+2025-11-08,EVAL-C Backpack,14
+2025-11-09,EVAL-C Backpack,19
+2025-11-10,EVAL-C Backpack,11
+2025-11-11,EVAL-C Backpack,10
+2025-11-12,EVAL-C Backpack,7
+2025-11-13,EVAL-C Backpack,3
+2025-11-14,EVAL-C Backpack,12
+2025-11-15,EVAL-C Backpack,16
+2025-11-16,EVAL-C Backpack,20
+2025-11-17,EVAL-C Backpack,17
+2025-11-18,EVAL-C Backpack,10
+2025-11-19,EVAL-C Backpack,4
+2025-11-20,EVAL-C Backpack,7
+2025-11-21,EVAL-C Backpack,12
+2025-11-22,EVAL-C Backpack,20
+2025-11-23,EVAL-C Backpack,20
+2025-11-24,EVAL-C Backpack,13
+2025-11-25,EVAL-C Backpack,6
+2025-11-26,EVAL-C Backpack,5
+2025-11-27,EVAL-C Backpack,5
+2025-11-28,EVAL-C Backpack,9
+2025-11-29,EVAL-C Backpack,17
+2025-11-30,EVAL-C Backpack,17
+2025-12-01,EVAL-C Backpack,16
+2025-12-02,EVAL-C Backpack,12
+2025-12-03,EVAL-C Backpack,5
+2025-12-04,EVAL-C Backpack,15
+2025-12-05,EVAL-C Backpack,12
+2025-12-06,EVAL-C Backpack,21
+2025-12-07,EVAL-C Backpack,19
+2025-12-08,EVAL-C Backpack,19
+2025-12-09,EVAL-C Backpack,3
+2025-12-10,EVAL-C Backpack,4
+2025-12-11,EVAL-C Backpack,9
+2025-12-12,EVAL-C Backpack,15
+2025-12-13,EVAL-C Backpack,25
+2025-12-14,EVAL-C Backpack,20
+2025-12-15,EVAL-C Backpack,19
+2025-12-16,EVAL-C Backpack,12
+2025-12-17,EVAL-C Backpack,9
+2025-12-18,EVAL-C Backpack,9
+2025-12-19,EVAL-C Backpack,12
+2025-12-20,EVAL-C Backpack,19
+2025-12-21,EVAL-C Backpack,16
+2025-12-22,EVAL-C Backpack,19
+2025-12-23,EVAL-C Backpack,7
+2025-12-24,EVAL-C Backpack,7
+2025-12-25,EVAL-C Backpack,14
+2025-12-26,EVAL-C Backpack,12
+2025-12-27,EVAL-C Backpack,18
